@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Register for upcoming workshops or send a question to the team." />
+  <title>CodeCraft Workshop | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">{/} CodeCraft</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeToggle" type="button">Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <h1>Contact & Registration</h1>
+    <form id="contactForm" class="card form-card" novalidate>
+      <div class="field">
+        <label for="fullName">Full Name *</label>
+        <input type="text" id="fullName" name="fullName" />
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" />
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="message">Message *</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+        <small class="error" id="messageError"></small>
+      </div>
+
+      <button class="btn" type="submit">Send Message</button>
+      <p class="success" id="formSuccess" hidden>Thanks! Your registration message has been validated and saved.</p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>CodeCraft Workshop — Student ID: 2621508</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

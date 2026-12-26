@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learning tracks, schedules, and frequently asked workshop questions." />
+  <title>CodeCraft Workshop | Tracks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">{/} CodeCraft</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="tracks.html" class="active" aria-current="page">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeToggle" type="button">Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <h1>Learning Tracks</h1>
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="frontend">Front-End</button>
+      <button class="tab-btn" data-tab="git">Git & Deploy</button>
+    </div>
+    <div class="card tab-panel" id="tabPanel">
+      Focus on HTML5, CSS Grid/Flexbox, DOM events, and responsive testing.
+    </div>
+
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <button class="faq-q" type="button">Do I need a backend for this project?</button>
+      <div class="faq-a">No. Everything runs client-side and deploys on GitHub Pages.</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>CodeCraft Workshop — Student ID: 2621508</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

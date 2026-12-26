@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Filterable front-end and systems workshops with instant enrollment list." />
+  <title>CodeCraft Workshop | Courses</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">{/} CodeCraft</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="courses.html" class="active" aria-current="page">Courses</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeToggle" type="button">Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <h1>Workshops & Courses</h1>
+    <div class="toolbar">
+      <input type="search" id="courseSearch" placeholder="Search courses (e.g., Grid, Git, JS)..." />
+      <span class="badge">Saved Seats: <strong id="seatCount">0</strong></span>
+    </div>
+
+    <section class="grid-3" id="courseList">
+      <article class="card course-item" data-title="html semantic accessibility">
+        <div>
+          <img class="course-img" src="images/html5.jpg" alt="HTML5 and semantic web structure" />
+          <h2>HTML5 & Accessibility</h2>
+          <p>Forms, ARIA basics, and semantic layout architecture.</p>
+        </div>
+        <button class="btn enroll-btn" data-course="HTML5 & Accessibility">Save Seat</button>
+      </article>
+
+      <article class="card course-item" data-title="css flexbox grid responsive">
+        <div>
+          <img class="course-img" src="images/css3.jpg" alt="CSS3 Grid and Flexbox layout" />
+          <h2>Flexbox & CSS Grid</h2>
+          <p>Responsive layouts for 375px, 768px, and 1280px+ screens.</p>
+        </div>
+        <button class="btn enroll-btn" data-course="Flexbox & CSS Grid">Save Seat</button>
+      </article>
+
+      <article class="card course-item" data-title="javascript dom validation storage">
+        <div>
+          <img class="course-img" src="images/js.jpg" alt="JavaScript DOM events and interactions" />
+          <h2>Modern JavaScript DOM</h2>
+          <p>Form validation, filters, events, and localStorage persistence.</p>
+        </div>
+        <button class="btn enroll-btn" data-course="Modern JavaScript DOM">Save Seat</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>CodeCraft Workshop — Student ID: 2621508</p>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="tracks.html">Tracks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
